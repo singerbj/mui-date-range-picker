@@ -20,7 +20,7 @@ jobs:
 
   build:
     name: Build Static Sites
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-slim
     needs: [ci]
     steps:
       - uses: actions/checkout@v4
@@ -50,7 +50,7 @@ jobs:
 
   deploy:
     name: Deploy to GitHub Pages
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-slim
     needs: [build]
     environment:
       name: github-pages
